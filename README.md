@@ -27,7 +27,7 @@ A CRISP-DM project that predicts whether a gaming ballot will pass or fail, from
 
 ## How to run
 
-1. Get the dataset and place it at `data/gaming-ballot-data-set.xls` — see `data/README.md`. The dataset is **not** included in this repo.
+1. Get the dataset and place it at `data/gaming-ballot-data-set.xls` — see `data/README.md`. po.
 2. Open `gaming-ballot.ipynb` in Jupyter or Google Colab.
 3. Run the cells in order.
 
