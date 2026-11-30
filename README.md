@@ -27,11 +27,11 @@ A CRISP-DM project that predicts whether a gaming ballot will pass or fail, from
 
 ## How to run
 
-1. Get the dataset and place it at `data/gaming-ballot-data-set.xls` — see `data/README.md`. po.
+1. The dataset is already included at `data/Gaming Ballot Data Set.xls` — see `data/README.md`.
 2. Open `gaming-ballot.ipynb` in Jupyter or Google Colab.
 3. Run the cells in order.
 
-The data path in the notebook is a relative path (`data/gaming-ballot-data-set.xls`), so it works outside Colab / Google Drive.
+The data path in the notebook is a relative path (`data/Gaming Ballot Data Set.xls`), so it works outside Colab / Google Drive.
 
 ## Requirements
 
@@ -39,6 +39,8 @@ The data path in the notebook is a relative path (`data/gaming-ballot-data-set.x
 - pandas, numpy, matplotlib, seaborn, scikit-learn, openpyxl
 - Jupyter / Google Colab
 
-## File
+## Files
 
 - `gaming-ballot.ipynb` — the full analysis notebook
+- `data/Gaming Ballot Data Set.xls` — gaming ballot dataset (1,287 county records)
+- `data/README.md` — dataset notes
