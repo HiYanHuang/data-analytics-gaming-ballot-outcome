@@ -1,11 +1,13 @@
 # Data
 
-The dataset is **not** included in this repo.
+## Gaming Ballot Data Set.xls
 
-Place the file here as:
+Gaming ballot dataset — 1,287 county-level records, target `DEPENDENT VARIABLE` (1 = ballot passed, 0 = failed).
+
+This dataset is included in this repo at:
 
 ```
-data/gaming-ballot-data-set.xls
+data/Gaming Ballot Data Set.xls
 ```
 
-Source file: "Gaming Ballot Data Set-1.xls" — 1,287 county-level records, target `DEPENDENT VARIABLE` (1 = ballot passed, 0 = failed).
+The notebook reads it from that relative path, so it runs as-is in Jupyter or Google Colab.
